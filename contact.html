@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>contact · Kevin Kipkosgei</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-left">
+            <a href="index.html" class="nav-item logo">· KEVIN KIPKOSGEI ·</a>
+        </div>
+        <div class="nav-right">
+            <a href="work.html" class="nav-item">work</a>
+            <a href="studio.html" class="nav-item">studio</a>
+            <a href="insights.html" class="nav-item">insights</a>
+            <a href="contact.html" class="nav-item active">contact</a>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1 class="page-title">CONTACT<span class="thin-dot">·</span></h1>
+        <div class="page-meta">reach out · collaborate · connect</div>
+    </section>
+
+    <div class="divider-long"></div>
+
+    <!-- contact grid -->
+    <section class="contact-grid">
+        <div class="contact-info">
+            <div class="contact-block">
+                <span class="contact-label">email</span>
+                <a href="mailto:kevinke386@gmail.com" class="contact-value large">kevinke386@gmail.com</a>
+                <span class="contact-note">response within 24h</span>
+            </div>
+
+            <div class="contact-block">
+                <span class="contact-label">social</span>
+                <div class="social-links">
+                    <a href="https://github.com/kevinke3" target="_blank" rel="noopener" class="social-link">github</a>
+                    <a href="#" class="social-link">linkedin</a>
+                    <a href="https://twitter.com/__kefin__" target="_blank" rel="noopener" class="social-link">twitter</a>
+                    <a href="https://wa.me/254721202555" target="_blank" rel="noopener" class="social-link">whatsapp</a>
+                    <a href="https://instagram.com/kefini._" target="_blank" rel="noopener" class="social-link">instagram</a>
+                </div>
+            </div>
+
+            <div class="contact-block">
+                <span class="contact-label">location</span>
+                <span class="contact-value">nairobi, kenya</span>
+                <span class="contact-note">available worldwide · remote</span>
+            </div>
+
+            <div class="contact-block">
+                <span class="contact-label">calendly</span>
+                <a href="https://calendly.com/kevinke386/30min" class="contact-value">schedule a call</a>
+                <span class="contact-note">30 min · free consultation</span>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <form class="contact-form" id="contactForm">
+                <div class="form-field">
+                    <label for="name" class="field-label">name</label>
+                    <input type="text" id="name" name="name" class="field-input" placeholder="your name" required>
+                    <span class="field-border"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="email" class="field-label">email</label>
+                    <input type="email" id="email" name="email" class="field-input" placeholder="your@email.com" required>
+                    <span class="field-border"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="project" class="field-label">project type</label>
+                    <select id="project" name="project" class="field-select" required>
+                        <option value="" disabled selected>select one</option>
+                        <option value="web">web application</option>
+                        <option value="mobile">mobile app</option>
+                        <option value="backend">backend / api</option>
+                        <option value="consulting">consulting</option>
+                        <option value="other">other</option>
+                    </select>
+                    <span class="field-border"></span>
+                </div>
+
+                <div class="form-field full-width">
+                    <label for="message" class="field-label">message</label>
+                    <textarea id="message" name="message" class="field-textarea" placeholder="tell me about your project..." rows="4" required></textarea>
+                    <span class="field-border"></span>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">send message</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </form>
+            <div class="form-success" id="formSuccess" style="display: none;">
+                <span class="success-icon">✓</span>
+                <p class="success-message">message sent · i'll respond within 24 hours</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider-long"></div>
+
+    <!-- availability -->
+    <section class="availability">
+        <div class="avail-grid">
+            <div class="avail-left">
+                <span class="avail-label">/ current status</span>
+            </div>
+            <div class="avail-right">
+                <div class="avail-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">available for select projects in 2030</span>
+                </div>
+                <div class="avail-schedule">
+                    <span class="schedule-item">next opening: june 2030</span>
+                    <span class="schedule-item">retainer spots: 2 left</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider-long"></div>
+
+    <footer class="site-footer">
+        <div class="footer-left">
+            <span class="footer-line">kevin kipkosgei · fullstack</span>
+            <span class="footer-line">eldoret · remote · 2024</span>
+        </div>
+        <div class="footer-right">
+            <a href="mailto:kevinke386@gmail.com" class="footer-email">kevinke386@gmail.com</a>
+            <span class="footer-legal">· all rights reserved · <span id="current-year"></span></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
